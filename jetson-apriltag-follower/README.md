@@ -298,6 +298,7 @@ finally:
 - **直接跟隨人**：以 `jetson-inference` 的 detectNet 偵測人物，標記被擋住時改用追蹤器延續。
 - **更平順的控制**：由比例控制改為 PD 控制，減少轉向時的來回擺動。
 
+影片連結:https://youtube.com/shorts/5oR-MqCVafI
 ---
 
 作者：[陳智煒、方泓閔]
